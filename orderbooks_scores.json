@@ -1,0 +1,23 @@
+{
+  "Training": [
+    {
+      "name": "Lelouch",
+      "score": 1343,
+      "date": "2026-12-14"
+    }
+  ],
+  "Sprint": [
+    {
+      "name": "Lelouch",
+      "score": 557,
+      "date": "2026-12-14"
+    }
+  ],
+  "Full mock": [
+    {
+      "name": "Lelouch",
+      "score": 2088,
+      "date": "2026-12-14"
+    }
+  ]
+}
