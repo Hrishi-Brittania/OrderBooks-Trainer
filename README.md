@@ -1,5 +1,9 @@
 # Order Books Trainer
 
+![Menu](Screenshot%202026-12-15%20102235.png)
+
+![Training Mode Board](Screenshot%202026-12-15%20102247.png)
+
 An unofficial practice tool for arbitrage-style order book assessments. Each board shows a set of BUY and SELL cards. Pick the trades that lock in the maximum cash profit, with every sale covered by something you bought, before the timer runs out.
 
 ## Features
@@ -24,3 +28,4 @@ Left-click a card to add a trade, right-click to remove one. **Enter** submits o
 MIT. See [LICENSE](LICENSE).
 
 *Not affiliated with or endorsed by any firm. Boards are original puzzles inspired by the general format of assessments.*
+
